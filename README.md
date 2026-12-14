@@ -1,4 +1,24 @@
-# glassbox-verify
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img alt="glassbox-verify" src="docs/logo-light.svg" width="520">
+  </picture>
+</p>
+
+<p align="center"><b>A second verifier for Glass Box ledgers that shares no code with the tool that wrote them.</b></p>
+
+<p align="center">
+  <img alt="language: Rust" src="https://img.shields.io/badge/language-Rust-b7410e?style=for-the-badge&labelColor=1f2328">
+  <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-3a4048?style=for-the-badge&labelColor=1f2328">
+  <a href="tests"><img alt="tests: 6 passing" src="https://img.shields.io/badge/tests-6%20passing-1f6f4a?style=for-the-badge&labelColor=1f2328"></a>
+  <a href="LICENSE"><img alt="license: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-3a4048?style=for-the-badge&labelColor=1f2328"></a>
+</p>
+
+<p align="center">
+  <a href="#why-a-second-verifier">Why a second verifier</a> •
+  <a href="#agreement-measured">Agreement, measured</a> •
+  <a href="#build-and-test">Build and test</a>
+</p>
 
 A second opinion on a [Glass Box](https://github.com/Yoh5/glassbox) ledger,
 written in Rust and sharing no line of code with the tool that wrote it.

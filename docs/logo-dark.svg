@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 449 170" width="449" height="170" role="img" aria-label="glassbox-verify">
+  <title>glassbox-verify</title>
+  <rect x="3" y="3" width="443" height="164" rx="16" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <circle cx="26" cy="24" r="5" fill="#484f58"/><circle cx="44" cy="24" r="5" fill="#484f58"/><circle cx="62" cy="24" r="5" fill="#484f58"/>
+  <g transform="translate(22.0 46.0) scale(0.6)"><path d="M76 20 l58 32 v66 l-58 32 l-58 -32 v-66 z" fill="none" stroke="#f2f2ee" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M18 52 l58 32 l58 -32 M76 84 v66" fill="none" stroke="#f2f2ee" stroke-width="5" opacity=".45"/>
+  <circle cx="118" cy="122" r="32" fill="#fb923c"/><path d="M103 122 l10 10 l20 -22" fill="none" stroke="#161b22" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="136.0" y="98.0" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="46" font-weight="700" fill="#f2f2ee" textLength="252.9" lengthAdjust="spacingAndGlyphs"><tspan fill="#fb923c">$ </tspan>glassbox</text>
+  <rect x="396.9" y="60" width="22" height="46" fill="#fb923c"/>
+  <text x="136.0" y="138.0" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="20" font-weight="400" fill="#8b949e" textLength="88.0" lengthAdjust="spacingAndGlyphs"># verify</text>
+</svg>
